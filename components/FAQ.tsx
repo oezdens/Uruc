@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Plus, HelpCircle } from 'lucide-react';
+import { Plus, HelpCircle, ArrowRight, ArrowLeft } from 'lucide-react';
 
 const faqData = [
   {
@@ -120,6 +120,22 @@ const FAQ: React.FC = () => {
                 </div>
               </div>
               <div className="pointer-events-none absolute inset-0 rounded-3xl ring-1 ring-inset ring-white/10"></div>
+            </div>
+          </div>
+        </div>
+
+        {/* Mobile caret indicators: subtle arrows to hint horizontal content */}
+        <div className="md:hidden">
+          <div className="pointer-events-none">
+            <div className="absolute right-4 top-1/2 -translate-y-1/2">
+              <div className="w-8 h-8 rounded-full bg-white/6 border border-white/10 flex items-center justify-center text-white/80 shadow-sm">
+                <ArrowRight className="w-4 h-4 text-white/80" />
+              </div>
+            </div>
+            <div className="absolute left-4 top-1/2 -translate-y-1/2">
+              <div className="w-8 h-8 rounded-full bg-white/6 border border-white/10 flex items-center justify-center text-white/60 shadow-sm">
+                <ArrowLeft className="w-4 h-4 text-white/60" />
+              </div>
             </div>
           </div>
         </div>
