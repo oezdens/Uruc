@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import LogoImg from '../Bilder/Logo.jpg';
 import { Menu, X } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 
@@ -103,9 +104,9 @@ const Navbar: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2 sm:gap-4 group">
             {/* Logo Image with soft edges */}
-            <div className="relative h-10 sm:h-16 flex-shrink-0">
+              <div className="relative h-10 sm:h-16 flex-shrink-0">
               <img 
-                src="/Bilder/Logo.jpg" 
+                src={LogoImg}
                 alt="Uruc Gutachten Logo" 
                 className="h-10 sm:h-16 w-auto object-contain rounded-lg shadow-lg shadow-black/30"
                 style={{ maskImage: 'linear-gradient(to right, black 80%, transparent 100%)', WebkitMaskImage: 'linear-gradient(to right, black 80%, transparent 100%)' }}

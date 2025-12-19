@@ -1,4 +1,5 @@
 import React from 'react';
+import GutachtenImg from '../Bilder/Gutachten_Mannheim.png';
 import { ShieldCheck, ArrowRight, ChevronDown } from 'lucide-react';
 
 const Hero: React.FC = () => {
@@ -8,7 +9,7 @@ const Hero: React.FC = () => {
       <div className="absolute inset-0 z-0">
         {/* Local Car Image */}
         <img 
-          src="/Bilder/Gutachten_Mannheim.png" 
+          src={GutachtenImg}
           alt="KFZ Gutachten Mannheim" 
           className="w-full h-full object-cover opacity-50"
         />
