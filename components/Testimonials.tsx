@@ -162,6 +162,22 @@ const Testimonials: React.FC = () => {
                 {/* Spacer for right padding scroll */}
                 <div className="min-w-[20px]"></div>
             </div>
+
+            {/* Mobile scroll indicators - small subtle arrows */}
+            <div className="md:hidden pointer-events-none">
+              {/* Left arrow indicator */}
+              <div className="absolute left-2 top-1/2 -translate-y-1/2 z-20">
+                <div className="w-6 h-6 rounded-full bg-black/60 border border-white/10 flex items-center justify-center backdrop-blur-sm">
+                  <ChevronLeft className="w-3 h-3 text-white/50" />
+                </div>
+              </div>
+              {/* Right arrow indicator */}
+              <div className="absolute right-2 top-1/2 -translate-y-1/2 z-20">
+                <div className="w-6 h-6 rounded-full bg-black/60 border border-white/10 flex items-center justify-center backdrop-blur-sm animate-pulse">
+                  <ChevronRight className="w-3 h-3 text-white/70" />
+                </div>
+              </div>
+            </div>
         </div>
       </div>
     </section>
