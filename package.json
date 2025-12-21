@@ -1,7 +1,8 @@
 {
-  "name": "apex-gutachten",
+  "name": "uruc-sachverstaendigenbuero",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://<your-username>.github.io/uruc-sachverstaendigenbuero",
   "type": "module",
   "scripts": {
     "dev": "vite",

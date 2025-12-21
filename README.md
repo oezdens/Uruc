@@ -1,20 +1,52 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Uruc Sachverständigenbüro
 
-# Run and deploy your AI Studio app
+Webseite für das KFZ-Sachverständigenbüro Uruc in Mannheim.
 
-This contains everything you need to run your app locally.
+## Technologie-Stack
 
-View your app in AI Studio: https://ai.studio/apps/drive/1enZvPJ1k4K8MUONw4uFMLjOYPGRJdx6Y
+- **React 19** mit TypeScript
+- **Vite** als Build-Tool
+- **Tailwind CSS** für Styling
+- **React Router** für Navigation
+- **Lucide React** für Icons
 
-## Run Locally
+## Lokal starten
 
-**Prerequisites:**  Node.js
+**Voraussetzungen:** Node.js (v18+)
 
+```bash
+# Abhängigkeiten installieren
+npm install
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+# Entwicklungsserver starten
+npm run dev
+```
+
+Die Seite ist dann unter `http://localhost:5173` erreichbar.
+
+## Build für Produktion
+
+```bash
+npm run build
+```
+
+Der fertige Build liegt im `dist/`-Ordner.
+
+## Deployment
+
+Das Projekt wird automatisch via GitHub Actions auf GitHub Pages deployed. Bei jedem Push auf `main` wird ein neuer Build erstellt und veröffentlicht.
+
+## Projektstruktur
+
+```
+├── components/       # React-Komponenten
+├── pages/            # Seitenkomponenten
+├── Bilder/           # Bildmaterial
+├── App.tsx           # Hauptkomponente
+├── index.tsx         # Einstiegspunkt
+└── vite.config.ts    # Vite-Konfiguration
+```
+
+## Lizenz
+
+Alle Rechte vorbehalten © Uruc Sachverständigenbüro

@@ -4,7 +4,7 @@ import { Star, MessageSquareQuote, ChevronLeft, ChevronRight, Quote, ShieldCheck
 const testimonials = [
   {
     name: "Thomas Weber",
-    role: "Porsche 911 Besitzer",
+  role: "VW Golf 8",
     initials: "TW",
     text: "Nach einem unverschuldeten Unfall war ich überfordert. Das Team von Uruc hat alles übernommen. Das Gutachten war extrem detailliert und die Versicherung hat sofort reguliert.",
     color: "from-indigo-500 to-purple-500",

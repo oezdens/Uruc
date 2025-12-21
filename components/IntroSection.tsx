@@ -27,12 +27,12 @@ const vorteilData = [
 
 const IntroSection: React.FC = () => {
   return (
-    <section id="ihre-vorteile" className="px-4 sm:px-6 py-12 sm:py-20 relative border-b border-white/5">
+    <section id="ihre-vorteile" className="py-12 sm:py-20 relative border-b border-white/5">
       {/* Gradient Background */}
       <div className="absolute inset-0 bg-gradient-to-br from-[#0e0e10] via-[#101014] to-[#0c0c10]"></div>
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-indigo-900/5 blur-[150px] rounded-full pointer-events-none"></div>
       {/* --- VORTEILE --- */}
-      <div className="max-w-7xl mx-auto relative z-10">
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
         {/* Section Header */}
         <div className="mb-12">
            <div className="w-full">

@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Plus, HelpCircle } from 'lucide-react';
+import URUCBeratungImg from '../Bilder/URUC_Beratung_Gutachten.png';
 
 const faqData = [
   {
@@ -107,7 +108,7 @@ const FAQ: React.FC = () => {
               }}></div>
               <div className="relative z-10 h-full flex flex-col">
                 <div className="relative flex-1 h-full">
-                  <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop" alt="FAQ preview" className="w-full h-full object-cover opacity-50 grayscale hover:grayscale-0 transition-all duration-700" />
+                  <img src={URUCBeratungImg} alt="URUC Beratung Gutachten" className="w-full h-full object-cover opacity-60 grayscale hover:grayscale-0 transition-all duration-700" />
                   
                   {/* Card Content Overlay */}
                   <div className="absolute bottom-0 left-0 p-8 w-full bg-gradient-to-t from-black via-black/80 to-transparent">

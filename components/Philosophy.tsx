@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowUpRight, ShieldCheck, BadgeCheck } from 'lucide-react';
+import GutachtenImg from '../Bilder/Gutachten.png';
 
 const Philosophy: React.FC = () => {
   return (
@@ -36,8 +37,8 @@ const Philosophy: React.FC = () => {
                         {/* Inner Image */}
                         <div className="relative h-[400px] sm:h-[500px] w-full group overflow-hidden">
                              <img 
-                                src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?q=80&w=2693&auto=format&fit=crop" 
-                                alt="Modern Car Interior Tech" 
+                                src={GutachtenImg} 
+                                alt="KFZ Gutachten" 
                                 className="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity duration-700 scale-100 group-hover:scale-105 transition-transform duration-1000 ease-out" 
                              />
                              {/* Overlay Gradient */}

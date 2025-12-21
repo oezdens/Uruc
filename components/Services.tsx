@@ -1,34 +1,38 @@
 import React from 'react';
-import { CarFront, BarChart3, Search, FileBadge, ArrowUpRight, CheckCircle2 } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2 } from 'lucide-react';
+import GutachtenMannheimImg from '../Bilder/Gutachten_Mannheim.png';
+import KFZBeratungImg from '../Bilder/KFZ_Beratung_Mannheim.png';
+import WertermittlungImg from '../Bilder/Wertermittlung_KFZ_Mannheim.png';
+import SondergutachtenImg from '../Bilder/Sondergutachten_Mannheim.png';
 
 const servicesData = [
   {
-    id: '01',
     title: 'Schadensgutachten',
     description: 'Komplexe Unfallabwicklung aus einer Hand. Wir übernehmen die technische Beweissicherung und Kommunikation zur Durchsetzung Ihrer Ansprüche.',
-    icon: CarFront,
-    features: ['Haftpflichtgutachten', 'Beweissicherung', 'Reparaturbestätigung']
+    features: ['Haftpflichtgutachten', 'Beweissicherung', 'Reparaturbestätigung'],
+    hasImage: true,
+    image: GutachtenMannheimImg
   },
   {
-    id: '02',
     title: 'Wertermittlung',
     description: 'Präzise Marktwertermittlung für exklusive Fahrzeuge. Ob für Versicherungen, Verkauf oder Bilanzierung – wir liefern belastbare Zahlen.',
-    icon: BarChart3,
-    features: ['Classic Data', 'Wiederbeschaffungswert', 'Händlereinkaufswert']
+    features: ['Classic Data', 'Wiederbeschaffungswert', 'Händlereinkaufswert'],
+    hasImage: true,
+    image: WertermittlungImg
   },
   {
-    id: '03',
     title: 'Beratung & Prüfung',
     description: 'Technische Due Diligence vor dem Fahrzeugkauf oder nach Reparaturen. Wir prüfen Lackdichte, Spaltmaße und Vorschäden.',
-    icon: Search,
-    features: ['Kaufberatung', 'Lackschichtmessung', 'Rechnungsprüfung']
+    features: ['Kaufberatung', 'Lackschichtmessung', 'Rechnungsprüfung'],
+    hasImage: true,
+    image: KFZBeratungImg
   },
   {
-    id: '04',
     title: 'Sondergutachten',
     description: 'Spezialisierte Expertise für nicht alltägliche Fälle. Von Brandschäden bis zu technischen Mängeln an Aggregaten und Motoren.',
-    icon: FileBadge,
-    features: ['Motorschäden', 'Brandschäden', 'Diebstahlschäden']
+    features: ['Motorschäden', 'Brandschäden', 'Diebstahlschäden'],
+    hasImage: true,
+    image: SondergutachtenImg
   }
 ];
 
@@ -67,25 +71,31 @@ const Services: React.FC = () => {
 
         {/* Services Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-          {servicesData.map((service) => (
-            <div key={service.id} className="group relative">
+          {servicesData.map((service, index) => (
+            <div key={index} className="group relative">
               
               {/* Card Container */}
-              <div className="rounded-2xl bg-[#0a0a0f]/80 backdrop-blur-sm border border-white/10 overflow-hidden transition-all duration-500 group-hover:border-white/20 group-hover:translate-y-[-4px] shadow-lg group-hover:shadow-xl group-hover:shadow-indigo-900/20">
+              <div className="rounded-2xl bg-[#0a0a0f]/80 backdrop-blur-sm border border-white/10 overflow-hidden transition-all duration-500 group-hover:border-white/20 group-hover:translate-y-[-4px] shadow-lg group-hover:shadow-xl group-hover:shadow-indigo-900/20 h-full flex flex-col">
                 
                 {/* Hover Background - Elegant Gray Tone */}
                 <div className="absolute inset-0 bg-gradient-to-br from-white/[0.05] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
                 
-                {/* Content */}
-                <div className="relative z-10 p-8 flex flex-col">
-                  
-                  {/* Top: Icon & ID */}
-                  <div className="flex justify-between items-start mb-8">
-                    <div className="w-12 h-12 rounded-xl bg-white/[0.03] border border-white/10 flex items-center justify-center text-slate-300 group-hover:text-white group-hover:bg-white/10 transition-all duration-500">
-                      <service.icon width={20} strokeWidth={1.5} />
-                    </div>
-                    <span className="font-mono text-xs text-white/20 group-hover:text-white/40 transition-colors">/{service.id}</span>
+                {/* Image Header for Schadensgutachten */}
+                {service.hasImage && service.image && (
+                  <div className="relative h-40 overflow-hidden">
+                    <img 
+                      src={service.image} 
+                      alt={service.title}
+                      className="w-full h-full object-cover object-center opacity-70 group-hover:opacity-90 group-hover:scale-105 transition-all duration-700"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0f] via-[#0a0a0f]/60 to-transparent"></div>
+                    {/* Glowing accent line */}
+                    <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-emerald-500/50 to-transparent"></div>
                   </div>
+                )}
+                
+                {/* Content */}
+                <div className="relative z-10 p-8 flex flex-col flex-1">
 
                   {/* Middle: Title & Desc */}
                   <div className="mb-6">
@@ -98,7 +108,7 @@ const Services: React.FC = () => {
                   </div>
 
                   {/* Bottom: Features List */}
-                  <div className="border-t border-white/5 pt-6">
+                  <div className="border-t border-white/5 pt-6 mt-auto">
                     <ul className="space-y-3">
                       {service.features.map((feature, idx) => (
                         <li key={idx} className="flex items-center gap-2 text-xs text-slate-500 group-hover:text-slate-300 transition-colors duration-300">
