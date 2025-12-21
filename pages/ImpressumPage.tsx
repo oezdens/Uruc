@@ -73,7 +73,8 @@ const ImpressumPage: React.FC = () => {
           <section className="p-6 md:p-8 rounded-2xl bg-[#0a0a0f]/80 border border-white/10">
             <h2 className="text-lg text-white font-medium mb-4">Steuerliche Angaben</h2>
             <p className="text-slate-400 text-sm leading-relaxed">
-              USt-IdNr.: Kleingewerbetreibend, keine USt-IdNr. vorhanden
+              USt-IdNr.: Kleingewerbetreibend, keine USt-IdNr. vorhanden<br />
+              Steuer-ID: DE234141535
             </p>
           </section>
 
